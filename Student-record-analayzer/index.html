@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart Student Analytics</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎓 Smart Student Analytics Dashboard</h1>
+
+<button onclick="toggleDarkMode()">🌙 Toggle Mode</button>
+
+<div class="form">
+  <input type="text" id="name" placeholder="Name">
+
+  <input type="number" id="marks" placeholder="Marks (0-100)" min="0" max="100">
+
+  <select id="dept">
+    <option value="">Select Department</option>
+    <option>Artificial Intelligence and Data Science (AI & DS)</option>
+    <option>Bio-Medical Engineering</option>
+    <option>Chemical Engineering</option>
+    <option>Mechatronics Engineering</option>
+    <option>Automobile Engineering</option>
+    <option>Computer Science and Business Systems</option>
+    <option>Industrial Biotechnology</option>
+    <option>Aeronautical Engineering</option>
+    <option>Electronics and Instrumentation Engineering (E&I)</option>
+    <option>Robotics and Automation</option>
+    <option>Polymer Technology</option>
+    <option>Petrochemical Engineering</option>
+    <option>Agricultural Engineering</option>
+    <option>Pharmaceutical Technology</option>
+    <option>Computer Science and Engineering (CSE)</option>
+    <option>Electronics and Communication Engineering (ECE)</option>
+    <option>Mechanical Engineering</option>
+    <option>Civil Engineering</option>
+    <option>Electrical and Electronics Engineering (EEE)</option>
+    <option>Information Technology (IT)</option>
+  </select>
+
+  <button onclick="addStudent()">Add Student</button>
+</div>
+
+<div class="controls">
+  <input type="text" id="search" placeholder="Search..." onkeyup="searchStudent()">
+  <button onclick="sortStudents()">Sort</button>
+  <button onclick="downloadCSV()">Export CSV</button>
+</div>
+
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Marks</th>
+<th>Dept</th>
+<th>Grade</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="tableBody"></tbody>
+</table>
+
+<div class="dashboard">
+  <h2>📊 Analytics</h2>
+  <p id="stats"></p>
+  <canvas id="chart"></canvas>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

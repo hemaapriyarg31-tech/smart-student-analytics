@@ -1,0 +1,70 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f6f9;
+  transition: 0.3s;
+}
+
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+.form input, .form select {
+  padding: 10px;
+  margin: 5px;
+}
+
+.controls input {
+  padding: 10px;
+  margin: 10px;
+}
+
+button {
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background: white;
+}
+
+.dark table {
+  background: #1e1e1e;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+tr.topper {
+  background: #c8e6c9;
+}
+
+.dashboard {
+  margin-top: 30px;
+  padding: 20px;
+  background: white;
+}
+
+.dark .dashboard {
+  background: #1e1e1e;
+}
